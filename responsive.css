@@ -1,0 +1,22 @@
+@media (max-width:760px){
+
+  .menu_icon{
+    display: block;
+  }
+  .menu{
+    display: none;
+    justify-content: flex-start;
+    padding-left: 50px;
+
+  }
+  nav{
+    display: flex;
+    position:static;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 0px 5px;
+    margin: 0;
+    
+  }
+
+}

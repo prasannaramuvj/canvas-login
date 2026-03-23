@@ -3,6 +3,8 @@
   margin: 0;
   box-sizing: border-box;
   color: white;
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
 }
 body{
   background-image: url('./a5e2b46195f0b563db9346d23e2558fe.webp');
@@ -53,7 +55,7 @@ nav{
 } */
 .menu-card {
   position: absolute;
-  top: 120%;
+  top: 100%;
   left:-50px;
   width:300px;
   display: flex;
@@ -94,7 +96,7 @@ nav{
 
 main{
   width: 100%;
-  margin-top: 200px;
+  margin-top:130px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -177,4 +179,59 @@ main{
 .btn{
   line-height: 22px;
   font-size: 14px;
+}
+
+
+footer span img{
+  width: 20px;
+}
+footer{
+  display: flex;
+  gap:10px;
+  justify-content: flex-end;
+  margin-top: 50px;
+  cursor: pointer;
+}
+.menu_icon{
+  display: none;
+}
+.sidecard{
+  display: block;
+}
+.menus{
+  position: absolute;
+  top: 0;
+  left:0;
+  width: 400px;
+  bottom:0;
+  padding-left: 40px;
+  background-color: #1d1f26;
+  height: 100vh;
+  padding-top: 140px;
+  display: none;
+}
+.menus ul{
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  gap: 30px;
+  list-style: none;
+}
+.menus ul li{
+  padding: 10px;
+  cursor: pointer;
+  padding: 5px;
+}
+.menus ul li:hover{
+  background-color: #2a2a40;
+}
+.close{
+  width: 40px;
+  position:absolute;
+  top:20px;
+  right:10px;
+  cursor: pointer;
+}
+.menu_icon:hover .menus{
+  display: block;
 }
