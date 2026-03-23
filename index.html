@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  body {
+  background: #111; /* like Canva dark overlay */
+  color: white;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.menu {
+  position: relative;
+  cursor: pointer;
+}
+
+/* Mega card */
+.mega-card {
+  position: absolute;
+  display: flex;
+  flex-direction:column;
+  top: 120%;
+  left: 0;
+  width: 500px;
+  display: flex;
+  background: #1e1e2f;
+  border-radius: 15px;
+  padding: 20px;
+  gap: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.3s;
+    background: #111; 
+
+}
+
+/* Left column */
+.left {
+  width: 50%;
+}
+
+.left p {
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.left p:hover {
+  background: #2a2a40;
+}
+
+/* Right panel */
+
+/* Show on hover */
+.menu:hover .mega-card {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+</style>
+<body>
+  <nav class="navbar">
+  <ul>
+    <li class="menu">
+      Design
+      <div class="mega-card">
+        <div class="left">
+          <p>Digital design ➤</p>
+          <p>Print design ➤</p>
+          <p>Images and photos ➤</p>
+          <p>Videos and audio ➤</p>
+          <p>Template library</p>
+        </div>
+      </div>
+    </li>
+  </ul>
+</nav>
+</body>
+</html>
